@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retros Enterprise | Premium Real Estate</title>
+    <meta name="description" content="Discover stunning properties including 4, 3, 2, 1 bedroom apartments, studios, and AirBnBs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Retros<span>Enterprise</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn-primary">Contact Us</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Premium Real Estate</span>
+            <h1 class="hero-title">Find Your Perfect <br><span class="gradient-text">Sanctuary</span></h1>
+            <p class="hero-subtitle">Discover premium 4, 3, 2, 1 bedroom apartments, elegant studios, and exclusive AirBnB stays tailored for you.</p>
+            
+            <div class="hero-search glass-panel">
+                <div class="search-input-group">
+                    <i data-lucide="map-pin" class="icon-primary"></i>
+                    <input type="text" placeholder="Search locations, zip codes...">
+                </div>
+                <button class="btn-primary gradient-btn">Search Property</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item glass-panel-sm">
+                    <h3>2k+</h3>
+                    <p>Properties</p>
+                </div>
+                <div class="stat-item glass-panel-sm">
+                    <h3>4.9</h3>
+                    <p>User Rating</p>
+                </div>
+                <div class="stat-item glass-panel-sm">
+                    <h3>150+</h3>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+            <div class="image-decoration dec-1"></div>
+            <div class="image-decoration dec-2"></div>
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Modern luxury home" class="hero-img">
+            <div class="floating-card glass-panel" style="bottom: 10%; left: -10%;">
+                <div class="agent-info">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Agent">
+                    <div>
+                        <h4>Sarah Jenkins</h4>
+                        <p>Top Agent</p>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i data-lucide="star" style="fill: #fbbf24; color: #fbbf24; width: 16px;"></i> 5.0
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="properties" class="properties-section">
+        <div class="section-header">
+            <h2 class="section-title">Exclusive <span class="gradient-text">Properties</span></h2>
+            <p class="section-subtitle">Explore our wide range of carefully curated properties matching your lifestyle.</p>
+        </div>
+        
+        <div class="filters-container">
+            <div class="filters scroll-hide" id="filters">
+                <button class="filter-btn active" data-filter="all">All Properties</button>
+                <button class="filter-btn" data-filter="4-bed">4 Bedrooms</button>
+                <button class="filter-btn" data-filter="3-bed">3 Bedrooms</button>
+                <button class="filter-btn" data-filter="2-bed">2 Bedrooms</button>
+                <button class="filter-btn" data-filter="1-bed">1 Bedroom</button>
+                <button class="filter-btn" data-filter="studio">Studio</button>
+                <button class="filter-btn" data-filter="airbnb">AirBnB</button>
+            </div>
+        </div>
+
+        <div class="property-grid" id="property-grid">
+            <!-- Properties will be injected here via JS -->
+        </div>
+        
+        <div class="view-more-container">
+            <button class="btn-secondary">View All Properties</button>
+        </div>
+    </section>
+
+    <section class="newsletter-section">
+        <div class="newsletter-wrapper glass-panel">
+            <div class="newsletter-content">
+                <h2>Stay in the loop</h2>
+                <p>Never miss an opportunity. Get the latest property listings directly in your inbox.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button class="btn-primary gradient-btn">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+            <p class="section-subtitle">Have questions? Send us a message and we'll get back to you shortly.</p>
+        </div>
+        <div class="contact-wrapper glass-panel">
+            <form action="mailto:hello@retrosenterprise.com" method="post" enctype="text/plain" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                </div>
+                <button type="submit" class="btn-primary gradient-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="about">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Retros<span>Enterprise</span></a>
+                    <p>Elevating your standard of living. Find your dream sanctuary with our curated portfolio of premium real estate.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <a href="#home">Home</a>
+                    <a href="#properties">Properties</a>
+                    <a href="#">Agents</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-links">
+                    <h3>Categories</h3>
+                    <a href="#">4 Bedrooms</a>
+                    <a href="#">3 Bedrooms</a>
+                    <a href="#">2 Bedrooms</a>
+                    <a href="#">Studios</a>
+                    <a href="#">AirBnBs</a>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <div class="contact-item">
+                        <i data-lucide="map-pin"></i>
+                        <p>123 Luxury Lane, New York, NY 10001</p>
+                    </div>
+                    <div class="contact-item">
+                        <i data-lucide="mail"></i>
+                        <p>hello@retrosenterprise.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i data-lucide="phone"></i>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Retros Enterprise. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
